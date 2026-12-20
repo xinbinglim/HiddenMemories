@@ -1,23 +1,9 @@
 
-/* =========================
-   GOOGLE FONT
-========================= */
-
 @import url('https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&display=swap');
-
-
-/* =========================
-   GLOBAL SETTINGS
-========================= */
 
 * {
     box-sizing: border-box;
 }
-
-
-/* =========================
-   BODY
-========================= */
 
 body {
     margin: 0;
@@ -29,25 +15,28 @@ body {
     justify-content: space-between;
     align-items: center;
 
-    background-color: #daa85a;
-    color: #362307;
+    
+    background: linear-gradient(
+        to right,
+        #eadcff 0%,
+        #eadcff calc(50% + 74px),
+        #c5a9d8 calc(50% + 74px),
+        #c5a9d8 calc(50% + 76px),
+        #ffe0eb calc(50% + 76px),
+        #ffe0eb 100%
+    );
+
+
+    color: #40264f;
     font-family: 'Goudy Bookletter 1911', serif;
     text-align: center;
 }
-
-
-/* Header and footer spacing */
 
 header h1,
 header p,
 footer p {
     margin: 4px 0;
 }
-
-
-/* =========================
-   SIDEBAR
-========================= */
 
 aside {
     position: fixed;
@@ -57,10 +46,10 @@ aside {
     width: 150px;
     height: 100vh;
 
-    background: #362307;
-    color: #eedbb8;
+    background: #69458b;
+    color: #fff5fc;
 
-    border-right: 4px solid #eedbb8;
+    border-right: 4px solid #d77da2;
     padding: 24px 14px;
 
     text-align: left;
@@ -75,20 +64,15 @@ aside a {
     margin-top: 6px;
     padding: 6px 8px;
 
-    color: #eedbb8;
+    color: #fff5fc;
     font-weight: bold;
     text-decoration: none;
 }
 
 aside a:hover {
-    background: #eedbb8;
-    color: #362307;
+    background: #ffe0eb;
+    color: #40264f;
 }
-
-
-/* =========================
-   DESK FRAME
-========================= */
 
 main {
     position: relative;
@@ -99,9 +83,6 @@ main {
     margin: 170px auto;
 }
 
-
-/* Wooden desk surface */
-
 section {
     position: relative;
     z-index: 2;
@@ -111,18 +92,20 @@ section {
 
     padding-top: 24px;
 
-    background-color: #644413;
-    background-image: url("https://www.transparenttextures.com/patterns/dark-wood.png");
+    background: linear-gradient(
+        to right,
+        #8966ae 0%,
+        #8966ae 49.5%,
+        #563766 49.5%,
+        #563766 50.5%,
+        #e39ab9 50.5%,
+        #e39ab9 100%
+    );
 
-    border: 7px solid #362307;
+    border: 7px solid #40264f;
 
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
 }
-
-
-/* =========================
-   NOTEBOOK
-========================= */
 
 .notebook {
     width: 170px;
@@ -131,14 +114,19 @@ section {
     margin: 0 auto;
     padding: 34px 16px 20px 22px;
 
-    background-color: #fff0c2;
-    border-left: 6px solid #976123;
+    background: linear-gradient(
+        to right,
+        #f1e6ff 50%,
+        #fff0f5 50%
+    );
+
+    border-left: 6px solid #b18acb;
 
     transform: rotate(-3deg);
 
     box-shadow:
-        inset 14px 0 18px -10px rgba(0, 0, 0, 0.4),
-        0 6px 14px rgba(0, 0, 0, 0.4);
+        inset 14px 0 18px -10px rgba(0, 0, 0, 0.3),
+        0 6px 14px rgba(0, 0, 0, 0.3);
 }
 
 .notebook h2 {
@@ -152,27 +140,19 @@ section {
     line-height: 24px;
 }
 
-
-/* =========================
-   DRAWERS
-========================= */
-
 .drawer {
     position: absolute;
     z-index: 1;
 
     padding: 10px;
 
-    background-color: #4a320d;
-    border: 4px solid #362307;
+    background-color: #7955a0;
+    border: 4px solid #40264f;
 
-    box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.45);
+    box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.3);
 
     transition: transform 0.4s ease;
 }
-
-
-/* Top drawer */
 
 #top-drawer {
     top: -24px;
@@ -182,14 +162,17 @@ section {
     height: 185px;
 
     padding-top: 30px;
+
+    background: linear-gradient(
+        to right,
+        #7955a0 50%,
+        #d77da2 50%
+    );
 }
 
 #top-drawer:hover {
     transform: translateY(-135px);
 }
-
-
-
 
 #left-drawer {
     top: 25px;
@@ -200,6 +183,8 @@ section {
 
     padding-left: 30px;
     padding-right: 32px;
+
+    background-color: #7955a0;
 }
 
 #left-drawer:hover {
@@ -215,6 +200,8 @@ section {
 
     padding-left: 30px;
     padding-right: 32px;
+
+    background-color: #d77da2;
 }
 
 #right-drawer:hover {
@@ -229,6 +216,12 @@ section {
     height: 185px;
 
     padding-top: 30px;
+
+    background: linear-gradient(
+        to right,
+        #7955a0 50%,
+        #d77da2 50%
+    );
 }
 
 #bottom-drawer:hover {
@@ -240,7 +233,8 @@ figure {
     margin: 0;
     padding: 8px;
 
-    background: #fffdf8;
+    background: #fff9fd;
+    color: #40264f;
     font-size: 0.9rem;
 }
 
@@ -253,17 +247,11 @@ article h2 {
     font-size: 1.1rem;
 }
 
-
-
-
 ul {
     margin: 0;
     padding-left: 20px;
     text-align: left;
 }
-
-
-
 
 figure img {
     width: 100%;
@@ -278,9 +266,6 @@ figcaption {
     margin-top: 4px;
 }
 
-
-
-
 .song {
     margin: 8px 0 0;
 }
@@ -290,10 +275,17 @@ figcaption {
 
     padding: 4px 6px;
 
-    background: #fffdf8;
-    color: #362307;
+    background: #fff0f7;
+    color: #704b91;
 
     text-decoration: none;
     font-weight: bold;
     font-size: 0.8rem;
+
+    transition: 0.3s ease;
+}
+
+.song a:hover {
+    background: #e8d5fa;
+    transform: scale(1.08);
 }
