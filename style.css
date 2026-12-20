@@ -1,5 +1,5 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cute+Font&display=swap');
 
 * {
     box-sizing: border-box;
@@ -28,7 +28,9 @@ body {
 
 
     color: #40264f;
-    font-family: 'Goudy Bookletter 1911', serif;
+    font-family: "Cute Font", sans-serif;
+    font-weight: 400;
+    font-style: normal;
     text-align: center;
 }
 
