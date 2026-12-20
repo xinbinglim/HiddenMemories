@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #e8c98d;
+    color: #4a2c12;
+    font-family: 'Nunito', sans-serif;
+    text-align: center;
+
+    padding: 6px 20px 6px 170px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 100vh;
+}
+
+header h1,
+header p,
+footer p {
+    margib: 4px 0;
+}
+
+aside {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+
+    background: #362307;
+    color: #eedbb8;
+    border-right: 4px solid #eedbb8;
+    padding: 24px 14px;
+    text-align: left;
+}
+
+aside h2 {
+    margin: 0 0 12px;
+}
+
+aside a{
+    display: block;
+    margin-top: 6px;
+    padding: 6px 8px;
+    color: #eedbb8;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+asode a:hover {
+    background-color: #eedbb8;
+    color: #362307;
+}
+
+main {
+    position: relative;
+    width: 460px;
+    height: 260px;
+    margin: 170px auto;
+}
+
+section{
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    padding-top: 24px;
+
+    background-color: #644413;
+    background-image: url("https://www.transparenttextures.com/patterns/dark-wood.png");
+    border: 7px solid #362307;
+    box-shadow: 0 10px 25px rgba(0,0,0, 0.5);
+}
+
+.notebook {
+    width: 170px;
+    height: 205px;
+
+    margin: 0 auto;
+    background-color: #fff0c2;
+    border-left: 6px solid #976123;
+
+    padding: 34px 16px 20px 22px;
+    transform: rotate(-3deg);
+    box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4),
+        0 6px 14px rgba(0, 0, 0, 0.4);
+}
+
+.notebook h2{
+    margin: 0 0 12px;
+    font-size: 1.3rem;
+}
+
+.notebook h2 {
+    margin: 0 0 12px;
+    font-size: 1.3rem;
+}
+
+.notebook p{
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 24px;
+}
+
+.drawer {
+    display: none;
+}
