@@ -1,41 +1,68 @@
-@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap');
+
+/* =========================
+   GOOGLE FONT
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&display=swap');
+
+
+/* =========================
+   GLOBAL SETTINGS
+========================= */
 
 * {
     box-sizing: border-box;
 }
 
+
+/* =========================
+   BODY
+========================= */
+
 body {
     margin: 0;
-    background-color: #e8c98d;
-    color: #4a2c12;
-    font-family: 'Nunito', sans-serif;
-    text-align: center;
-
     padding: 6px 20px 6px 170px;
+    min-height: 100vh;
+
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    min-height: 100vh;
+
+    background-color: #daa85a;
+    color: #362307;
+    font-family: 'Goudy Bookletter 1911', serif;
+    text-align: center;
 }
+
+
+/* Header and footer spacing */
 
 header h1,
 header p,
 footer p {
-    margib: 4px 0;
+    margin: 4px 0;
 }
+
+
+/* =========================
+   SIDEBAR
+========================= */
 
 aside {
     position: fixed;
     top: 0;
     left: 0;
+
     width: 150px;
     height: 100vh;
 
     background: #362307;
     color: #eedbb8;
+
     border-right: 4px solid #eedbb8;
     padding: 24px 14px;
+
     text-align: left;
 }
 
@@ -43,57 +70,75 @@ aside h2 {
     margin: 0 0 12px;
 }
 
-aside a{
+aside a {
     display: block;
     margin-top: 6px;
     padding: 6px 8px;
+
     color: #eedbb8;
     font-weight: bold;
     text-decoration: none;
 }
 
-asode a:hover {
-    background-color: #eedbb8;
+aside a:hover {
+    background: #eedbb8;
     color: #362307;
 }
 
+
+/* =========================
+   DESK FRAME
+========================= */
+
 main {
     position: relative;
+
     width: 460px;
     height: 260px;
+
     margin: 170px auto;
 }
 
-section{
+
+/* Wooden desk surface */
+
+section {
     position: relative;
     z-index: 2;
+
     width: 100%;
     height: 100%;
+
     padding-top: 24px;
 
     background-color: #644413;
     background-image: url("https://www.transparenttextures.com/patterns/dark-wood.png");
+
     border: 7px solid #362307;
-    box-shadow: 0 10px 25px rgba(0,0,0, 0.5);
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
 }
+
+
+/* =========================
+   NOTEBOOK
+========================= */
 
 .notebook {
     width: 170px;
     height: 205px;
 
     margin: 0 auto;
+    padding: 34px 16px 20px 22px;
+
     background-color: #fff0c2;
     border-left: 6px solid #976123;
 
-    padding: 34px 16px 20px 22px;
     transform: rotate(-3deg);
-    box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4),
-        0 6px 14px rgba(0, 0, 0, 0.4);
-}
 
-.notebook h2{
-    margin: 0 0 12px;
-    font-size: 1.3rem;
+    box-shadow:
+        inset 14px 0 18px -10px rgba(0, 0, 0, 0.4),
+        0 6px 14px rgba(0, 0, 0, 0.4);
 }
 
 .notebook h2 {
@@ -101,12 +146,130 @@ section{
     font-size: 1.3rem;
 }
 
-.notebook p{
+.notebook p {
     margin: 0;
     font-size: 0.95rem;
     line-height: 24px;
 }
 
+
+/* =========================
+   DRAWERS
+========================= */
+
 .drawer {
-    display: none;
+    position: absolute;
+    z-index: 1;
+
+    padding: 10px;
+
+    background-color: #4a320d;
+    border: 4px solid #362307;
+
+    box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.45);
+
+    transition: transform 0.4s ease;
+}
+
+
+/* Top drawer */
+
+#top-drawer {
+    top: -24px;
+    left: 80px;
+
+    width: 300px;
+    height: 185px;
+
+    padding-top: 30px;
+}
+
+#top-drawer:hover {
+    transform: translateY(-135px);
+}
+
+
+/* Left drawer */
+
+#left-drawer {
+    top: 25px;
+    left: -24px;
+
+    width: 220px;
+    height: 210px;
+
+    padding-left: 30px;
+    padding-right: 32px;
+}
+
+#left-drawer:hover {
+    transform: translateX(-165px);
+}
+
+
+/* =========================
+   DRAWER CONTENT / CARDS
+========================= */
+
+article,
+figure {
+    margin: 0;
+    padding: 8px;
+
+    background: #fffdf8;
+    font-size: 0.9rem;
+}
+
+article h2,
+article p {
+    margin: 0 0 6px;
+}
+
+article h2 {
+    font-size: 1.1rem;
+}
+
+
+/* Memories list */
+
+ul {
+    margin: 0;
+    padding-left: 20px;
+    text-align: left;
+}
+
+
+/* Picture */
+
+figure img {
+    width: 100%;
+    height: 95px;
+
+    object-fit: cover;
+    display: block;
+}
+
+figcaption {
+    font-size: 0.8rem;
+    margin-top: 4px;
+}
+
+
+/* Song link */
+
+.song {
+    margin: 8px 0 0;
+}
+
+.song a {
+    display: inline-block;
+
+    padding: 4px 6px;
+
+    background: #fffdf8;
+    color: #362307;
+
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.8rem;
 }
