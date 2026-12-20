@@ -189,7 +189,7 @@ section {
 }
 
 
-/* Left drawer */
+
 
 #left-drawer {
     top: 25px;
@@ -206,10 +206,34 @@ section {
     transform: translateX(-165px);
 }
 
+#right-drawer {
+    top: 25px;
+    right: -24px;
 
-/* =========================
-   DRAWER CONTENT / CARDS
-========================= */
+    width: 220px;
+    height: 210px;
+
+    padding-left: 30px;
+    padding-right: 32px;
+}
+
+#right-drawer:hover {
+    transform: translateX(165px);
+}
+
+#bottom-drawer {
+    bottom: -24px;
+    left: 80px;
+
+    width: 300px;
+    height: 185px;
+
+    padding-top: 30px;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(135px);
+}
 
 article,
 figure {
@@ -230,7 +254,7 @@ article h2 {
 }
 
 
-/* Memories list */
+
 
 ul {
     margin: 0;
@@ -239,7 +263,7 @@ ul {
 }
 
 
-/* Picture */
+
 
 figure img {
     width: 100%;
@@ -255,7 +279,7 @@ figcaption {
 }
 
 
-/* Song link */
+
 
 .song {
     margin: 8px 0 0;
